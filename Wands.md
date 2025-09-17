@@ -2,26 +2,26 @@ Wands are the core of magic casting in the Ethermist mod. Wands are built up of 
 
 Any orb can be combined with any handle. A wand will display its associated orb in its texture, and the color of the handle displays what the handle is.
 
-# Crafting
+# **Crafting**
 
 There are a few different things you can do with wands when it comes to crafting. Handles and crafted wands can be dyed in a crafting table, and you use a Wandforging Table to both craft wands and swap wand parts with each other. An anvil, as with vanilla, can be used to combine wands of similar types with each other. Currently, 2 wands of different types cannot be combined on their own, but if you change the orb (type) of one of the wands to match the other in a Wandforging table, you can then combine them in an anvil.
 
 
-### Wandforging Table
+## Wandforging Table
 
 The Wandforging Table is crafted with any planks and 2 amethyst shards, similar to how a smithing table is crafted. It is how you both obtain wands, as well as swap handles and orbs out of preexisting wands. It has 2 input slots, with either one accepting a wand, a handle, or an orb (or whatever the recipe accepts, like the Heavy Wand takes a Heavy Core as an "orb"). The behaviour of the table/recipe depends on what you put in:
 
-**Orb + Orb** and **Handle + Handle** don't do anything, as probably expected. They craft into nothing. **Wand + Wand** is done in an anvil, and as such has no interactions in the wandforging table. 
+- **Orb + Orb** and **Handle + Handle** don't do anything, as probably expected. They craft into nothing. **Wand + Wand** is done in an anvil, and as such has no interactions in the wandforging table. 
 
-**Orb + Handle** is how you will craft a wand from scratch. Assuming a combo exists, putting a handle and an orb in the table will result in a wand with those parts. For example: a Diamond Handle and a Poison Orb will result in a Diamond Poison Wand - a Poison Wand with a diamond handle.
+- **Orb + Handle** is how you will craft a wand from scratch. Assuming a combo exists, putting a handle and an orb in the table will result in a wand with those parts. For example: a Diamond Handle and a Poison Orb will result in a Diamond Poison Wand - a Poison Wand with a diamond handle.
 
-**Orb + Wand** allows you to swap out the orb of a preexisting wand. This functions similarly to a smithing table - all parts of the wand, including enchantments, dye color, and current handle are then applied to a new wand with that orb type. For example: a Dull Wand with Unbreaking III and a Flame Orb will result in a Flame Wand with Unbreaking III.
+- **Orb + Wand** allows you to swap out the orb of a preexisting wand. This functions similarly to a smithing table - all parts of the wand, including enchantments, dye color, and current handle are then applied to a new wand with that orb type. For example: a Dull Wand with Unbreaking III and a Flame Orb will result in a Flame Wand with Unbreaking III.
 
-**Wand + Handle** functions the same way **Orb + Wand** does, except the wand type stays the same, and the handle is what gets changed. For example: a Lapis Dull Wand and a Golden Handle will make a Golden Dull Wand.
+- **Wand + Handle** functions the same way **Orb + Wand** does, except the wand type stays the same, and the handle is what gets changed. For example: a Lapis Dull Wand and a Golden Handle will make a Golden Dull Wand.
 
 Note that any of these combinations can be put in the table in any order - a Wand and an Orb will function the same as an Orb and a Wand.
 
-### Dying Wands
+## Dying Wands
 
 # Orbs
 
