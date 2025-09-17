@@ -29,7 +29,7 @@ For the purpose of both differentiating your wands, as well as just general aest
 To dye a wand, just put the wand and any number of dyes in a crafting table. Enchantments and other data will be saved when dying wands.
 
 A couple notes:
-- There is a config option to disable the enchantment tint, to make handle dye colors more obvious. Enchantment tints are enabled by default, but it could help to disable them if you are having a hard time differentiating wands.
+- There is a config option to disable the enchantment tint on wands, to make handle dye colors more obvious. Enchantment tints are enabled by default, but it could help to disable them if you are having a hard time differentiating wands.
 - Dyes will be saved in crafting, like changing wand handles or orbs in a wandforging table.
 
 # Orbs
