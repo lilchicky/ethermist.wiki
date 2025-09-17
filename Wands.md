@@ -24,7 +24,7 @@ Note that any of these combinations can be put in the table in any order - a Wan
 
 ## Dying Wands
 
-For the purpose of both differentiating your wands, as well as just general aesthetics, you are able to dye the wooden part of any wand or wand handle. Dying works the same as leather, dyes can be mix and matched to create colors outside the normal dyes. You can remove all dyes from a wand simply by right clicking a cauldron with water in it while holding a wand, just like vanilla.
+For the purpose of both differentiating your wands, as well as just general aesthetics, you are able to dye the wooden part of any wand or wand handle. Dying works the same as leather, dyes can be mixed and matched to create colors outside the normal dyes. You can remove all dyes from a wand simply by right clicking a cauldron with water in it while holding a wand, just like vanilla.
 
 To dye a wand, just put the wand and any number of dyes in a crafting table. Enchantments and other data will be saved when dying wands.
 
