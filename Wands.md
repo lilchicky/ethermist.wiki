@@ -43,44 +43,44 @@ These are the default orbs included in my mod. Any orbs added by external mods w
 
 Certain wand handles can buff the special effects of wands - the relevant stats will be displayed as default/buffed, when applicable.
 
-# Dull Orb
+### Dull Orb
 - No special effects.
 - Found in Dungeons and the Stronghold, as well as in common chests in the Ethermist.
 This orb is the easiest to obtain, and can be considered the "default" wand.
 
-# Flame Orb
+### Flame Orb
 - Ignites hit entities for 10/20 seconds.
 - Found in Nether Fortresses and Bastions.
 
-# Poison Orb
+### Poison Orb
 - Applies Poison III to hit entities for 5/10 seconds.
 - Found in Jungle Temples, Mineshafts, and can be dropped by Cave Spiders.
 
-# Levitation Orb
+### Levitation Orb
 - Applies Levitation I to hit enemies for 5/7.5 seconds.
 - Found in End Cities.
 
-# Wither Orb
+### Wither Orb
 - Applies Wither II to hit entities for 5/10 seconds.
 - Not currently obtainable.
 
-# Witch Orb
+### Witch Orb
 - Has a chance to apply Regeneration I/II for 2/4 seconds, Fire Resistance for 5/10 seconds, **or** Speed I/II for 3/6 seconds to the caster. If the caster is in water, they have an additional 50% chance to also get Water Breathing for 5/20 seconds. Hit entities have a chance to get Slowness I/II for 3/6 seconds, Weakness I for 4/8 seconds, **or** Poison I for 4/8 seconds.
 - Found in Pillager Outposts, and can be dropped by Witches.
 
-# Heavy Core (Vanilla Item)
+### Heavy Core (Vanilla Item)
 - Wand now functions identically to a vanilla mace.
 - Found in Trial Chamber vaults opened with an Ominous Vault Key.
 
-# Frozen Orb
+### Frozen Orb
 - Wand applies freezing ticks (like from powdered snow) to the target for 3/6 seconds.
 - Found in Igloos.
 
-# Glass Orb
+### Glass Orb
 - Wand damage is greatly increased, but wand durability is extremely low.
 - Crafted.
 
-# Glimmerbug Orb
+### Glimmerbug Orb
 - Hitting an entity with a projectile will spawn a friendly Glimmerbug to fight for you. The Glimmerbug exists for either 4x the cooldown of the wand, or for 3 seconds, whichever is larger. If a buff handle is applied, summoned Glimmerbugs will gain Resistance I, Strength I, and Regeneration I for their entire lifespan.
 - Dropped from the Glimmerbug Queen, or found in chests in the Glimmerbug Cave.
 
@@ -93,9 +93,9 @@ Handles will apply one or both of two things: a stat bonus and/or whether or not
 
 These are the default handles included in my mod. All handles can be crafted, although some may appear as loot. 
 
-# Wooden Wand Handle
+### Wooden Wand Handle
 - No changes.
 Can be considered the "default" handle, and is the easiest to craft.
 
-# Golden Handle
+### Golden Handle
 - +3 Damage.
